@@ -1,4 +1,17 @@
 # Agentic and Fractal Reasoning for Automated Fact-Checking
+
+## Project Context
+
+This project is an extension of the **Alternus Vera Research Project**
+supervised by **Dr. Ali Arsanjani**. It contributes to the **AI4Good**
+mission of detecting, ranking, and mitigating digital misinformation
+and disinformation through predictive machine learning models,
+LLM-based agents, Chain-of-Thought (CoT), and Fractal Chain-of-Thought
+(FCoT) reasoning.
+
+For more details on the core methodology, visit
+[Alternus Vera](https://alternusvera.com) or the
+[AI4Good Core Repository](https://github.com/chriss-mo/ai4good).
   
 ## Project Overview
 Online misinformation spreads rapidly and can influence public opinion, policy decisions, and social discourse. Detecting misleading or biased information in news articles is challenging because credibility depends not only on factual accuracy but also on factors such as tone, intent, framing, and contextual alignment between headlines and content.
